@@ -34,7 +34,7 @@ animations and a clean, editorial UI.
 
 # 🚀 Overview
 
-This is my personal portfolio, showcasing real projects — SpicyEat, Ticket
+This is my personal portfolio, showcasing real projects — Suvai, Ticket
 Booking, Trip Meter, Intern Flow, and Recruit Flow — along with my
 experience, technical expertise, and GitHub activity.
 
